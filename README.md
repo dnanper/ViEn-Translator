@@ -1,3 +1,11 @@
+# Report
+
+[Bài báo: Transformer.pdf](results/Transformer.pdf)
+
+# Empirical Results
+
+![Kết quả thực nghiệm](results/image_4.png)
+
 # Vietnamese-English Translator
 
 Complete Neural Machine Translation system using Transformer architecture.
